@@ -9,8 +9,8 @@ Hệ thống tự động sinh câu hỏi trắc nghiệm (MCQ) từ văn bản 
 
 ```bash
 # 1. Clone & cài đặt
-git clone https://github.com/YOUR_USERNAME/VietQGen.git
-cd VietQGen
+git clone https://github.com/LeKhanhToan1509/btl-qgen.git
+cd btl-qgen
 pip install -r requirements.txt
 
 # 2. Cấu hình OpenAI API (khuyến nghị)
@@ -67,7 +67,7 @@ Input Text → Answer Extraction → Question Generation → Distractor Generati
 ### Bước 1: Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/VietQGen.git
+git clone https://github.com/LeKhanhToan1509/btl-qgen.git
 cd VietQGen
 ```
 
