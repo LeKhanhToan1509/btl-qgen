@@ -93,14 +93,21 @@ pip install -r requirements.txt
 - `pyaudio` có thể cần cài thêm: `pip install pipwin && pipwin install pyaudio`
 - Nếu không cần speech recognition, comment dòng `pyaudio` trong requirements.txt
 
-### Bước 4: Tải Model (Optional)
+### Bước 4: Tải Model (Optional - chỉ cần nếu dùng ViT5 offline)
 
-Nếu muốn dùng ViT5 offline, tải model (~2.7GB):
+Model files không có trong repo (quá lớn). Tải từ Google Drive:
 
 ```bash
-# Model ViT5 fine-tuned đã có sẵn trong vit5-qg-output/
-# Word2Vec đã có sẵn trong data/vi_word2vec.kv
+# Tải ViT5 fine-tuned model (~862MB)
+# Link: [Google Drive - vit5-qg-output.zip]
+# Giải nén vào thư mục vit5-qg-output/
+
+# Tải Word2Vec Vietnamese (~1.8GB)
+# Link: [Google Drive - vi_word2vec.zip]
+# Giải nén vào thư mục data/
 ```
+
+**Hoặc dùng GPT (khuyến nghị):** Không cần tải model, chỉ cần `OPENAI_API_KEY` trong `.env`
 
 ---
 
