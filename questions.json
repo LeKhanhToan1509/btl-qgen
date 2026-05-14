@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "question": "Trường Đại học Bách khoa Hà Nội được thành lập vào năm nào?",
+    "answer": "1956",
+    "options": [
+      "1956",
+      "1.173",
+      "2.347",
+      "1.564"
+    ],
+    "correct_index": 0
+  },
+  {
+    "id": 2,
+    "question": "Trường có bao nhiêu sinh viên?",
+    "answer": "hơn 45.000 sinh viên",
+    "options": [
+      "hơn 22.500 sinh viên",
+      "hơn 45.000 sinh viên",
+      "hơn 90.000 sinh viên",
+      "hơn 27.000 sinh viên"
+    ],
+    "correct_index": 1
+  },
+  {
+    "id": 3,
+    "question": "Diện tích của khuôn viên Trường Đại học Bách khoa Hà Nội là bao nhiêu?",
+    "answer": "26 hecta",
+    "options": [
+      "52 hecta",
+      "18,2 hecta",
+      "26 hecta",
+      "13 hecta"
+    ],
+    "correct_index": 2
+  }
+]
